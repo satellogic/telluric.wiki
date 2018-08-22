@@ -8,4 +8,5 @@
 8. If everything is correct, upload to production environment: `twine upload dist/* --repository-url  https://upload.pypi.org/legacy/`
 9. `git push upstream master && git push upstream --tags`
 10. Advance version in `docs/source/conf.py` to `vX.Y+1.dev0` and `git commit -m 'Bump to next development version'`
+11. Send an email to https://mail.python.org/mailman/listinfo/python-announce-list about the new release, similar to https://mail.python.org/pipermail/python-announce-list/2018-April/011908.html
 
