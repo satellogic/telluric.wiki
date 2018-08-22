@@ -1,4 +1,4 @@
-1. Update version in docs: https://github.com/satellogic/telluric/blob/master/docs/source/conf.py
+1. Update version in docs: https://github.com/satellogic/telluric/blob/master/docs/source/conf.py and in the Changelog, including the date
 2. `git commit -m 'Bump version'` directly on `master` branch
 3. `git tag -a vX.Y.Z`, and `Version X.Y.Z` in the tag message (versioneer takes care of the rest)
 4. Check that there are no leftover files (`git clean -i` or `cd .. && git clone telluric telluric-clean`)
