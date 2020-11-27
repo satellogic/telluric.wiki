@@ -2,8 +2,8 @@
 2. `git commit -m 'Bump version'` directly on `master` branch
 3. `git tag -a vX.Y.Z`, and `Version X.Y.Z` in the tag message (versioneer takes care of the rest)
 4. Check that there are no leftover files (`git clean -i` or `cd .. && git clone telluric telluric-clean`)
-5. `pip install -U setuptools wheel twine` if needed
-6. Generate sdist and bdist_wheel: `python setup.py sdist bdist_wheel`
+5. `pip install -U twine build` if needed
+6. Generate sdist and bdist_wheel: `python -m build .`
 7. Upload to test environment to see that everything works: `twine upload dist/* --repository-url https://test.pypi.org/legacy/` (note: if there are old releases in `dist/*`, twine will complain)
 8. If everything is correct, upload to production environment: `twine upload dist/* --repository-url  https://upload.pypi.org/legacy/`
 9. `git push upstream master && git push upstream --tags`
